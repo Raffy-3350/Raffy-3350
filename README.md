@@ -1,26 +1,18 @@
 <!-- Header Wave -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:4285F4,100:BF91F3&height=180§ion=header&text=Raffy%20Lapiz&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20UI%2FUX%20Designer&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:4285F4,100:BF91F3&height=220§ion=header&text=Raffy%20Lapiz&fontSize=44&fontColor=ffffff&fontAlignY=33&desc=Full%20Stack%20Developer%20%7C%20UI%2FUX%20Designer&descAlignY=53&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
 </div>
 
 <!-- Typing Intro -->
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1200&color=70A5FD¢er=true&vCenter=true&width=600&lines=Hey%2C+I'm+Raffy+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile!;Building+Clean+Web+%26+Mobile+Experiences;Full+Stack+Developer+%7C+Designer" alt="Typing SVG" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=70A5FD¢er=true&vCenter=true&width=600&lines=Hey%2C+I'm+Raffy+%F0%9F%91%8B;Welcome+to+my+GitHub;Building+Web+and+Mobile+Apps;Full+Stack+Developer+%7C+Designer" alt="Typing SVG" />
 </div>
 
 <!-- Social Links & Profile Views -->
 <div align="center">
-  <a href="#" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" />
-  </a>
-  <a href="https://web.facebook.com/raffy.lapiz.26" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
-  </a>
-  <a href="mailto:raffylapiz3350@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
+  <a href="#" target="_blank"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
+  <a href="https://web.facebook.com/raffy.lapiz.26" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="mailto:raffylapiz3350@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <img src="https://komarev.com/ghpvc/?username=Raffy-3350&label=VIEWS&style=for-the-badge&color=BF91F3" alt="Profile Views" />
 </div>
 
