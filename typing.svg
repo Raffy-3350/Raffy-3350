@@ -36,3 +36,29 @@
   <text x="300" y="32" text-anchor="middle" class="text" clip-path="url(#clip3)">Building Web &amp; Mobile Apps</text>
   <text x="300" y="32" text-anchor="middle" class="text" clip-path="url(#clip4)">Full Stack Developer | Designer</text>
 </svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="footerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BF91F3" />
+      <stop offset="50%" stop-color="#4285F4" />
+      <stop offset="100%" stop-color="#1A1B27" />
+    </linearGradient>
+  </defs>
+
+  
+  <path fill="url(#footerGrad)" opacity="0.45" d="M0,45 C300,5 900,85 1200,35 L1200,120 L0,120 Z">
+    <animate attributeName="d" dur="10s" repeatCount="indefinite" calcMode="spline" keyTimes="0; 0.5; 1" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" values="
+        M0,45 C300,5 900,85 1200,35 L1200,120 L0,120 Z;
+        M0,35 C350,85 850,5 1200,45 L1200,120 L0,120 Z;
+        M0,45 C300,5 900,85 1200,35 L1200,120 L0,120 Z" />
+  </path>
+
+  
+  <path fill="url(#footerGrad)" opacity="0.9" d="M0,55 C350,95 850,15 1200,50 L1200,120 L0,120 Z">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite" calcMode="spline" keyTimes="0; 0.5; 1" keySplines="0.42 0 0.58 1; 0.42 0 0.58 1" values="
+        M0,55 C350,95 850,15 1200,50 L1200,120 L0,120 Z;
+        M0,45 C300,15 900,95 1200,55 L1200,120 L0,120 Z;
+        M0,55 C350,95 850,15 1200,50 L1200,120 L0,120 Z" />
+  </path>
+</svg>
