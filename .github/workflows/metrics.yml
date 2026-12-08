@@ -1,8 +1,9 @@
 name: Metrics
+
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 */6 * * *"   # every 6 hrs
+    - cron: "0 */6 * * *" # every 6 hours
 
 jobs:
   metrics:
@@ -21,3 +22,4 @@ jobs:
           plugin_languages_analysis_timeout: 15
           plugin_languages_limit: 8
           config_timezone: Asia/Manila
+          config_twemoji: yes
