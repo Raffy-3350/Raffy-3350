@@ -31,7 +31,7 @@
     </clipPath>
   </defs>
 
-  <text x="300" y="32" text-anchor="middle" class="text" clip-path="url(#clip1)">I'M RAFFY</text>
+  <text x="300" y="32" text-anchor="middle" class="text" clip-path="url(#clip1)">Hey, I'm Raffy</text>
   <text x="300" y="32" text-anchor="middle" class="text" clip-path="url(#clip2)">Welcome to my GitHub</text>
   <text x="300" y="32" text-anchor="middle" class="text" clip-path="url(#clip3)">Building Web &amp; Mobile Apps</text>
   <text x="300" y="32" text-anchor="middle" class="text" clip-path="url(#clip4)">Full Stack Developer | Designer</text>
