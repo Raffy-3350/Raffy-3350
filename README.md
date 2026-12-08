@@ -5,7 +5,7 @@
 
 <!-- Typing Intro -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=70A5FD¢er=true&vCenter=true&width=600&lines=Hey%2C+I'm+Raffy+%F0%9F%91%8B;Welcome+to+my+GitHub;Building+Web+and+Mobile+Apps;Full+Stack+Developer+%7C+Designer" alt="Typing SVG" />
+  <img src="https://raw.githubusercontent.com/Raffy-3350/Raffy-3350/main/typing.svg" alt="Typing Animation" />
 </div>
 
 <!-- Social Links & Profile Views -->
@@ -20,7 +20,7 @@
 
 <!-- Showcase GIF (preserves natural aspect ratio without stretching) -->
 <div align="center">
-  <img src="https://i.pinimg.com/originals/b1/5b/d5/b15bd596014d9d9310e59b07b85da550.gif" width="720" alt="Developer Banner" />
+  <img src="https://i.pinimg.com/originals/b1/5b/d5/b15bd596014d9d9310e59b07b85da550.gif" width="998" height="350" alt="Developer Banner" />
 </div>
 
 ---
