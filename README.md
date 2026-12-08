@@ -1,3 +1,4 @@
+<meta name="google-site-verification" content="mg1C2W47vgIJKaDTbS66Mym6sR0PTYwVYqC4-bLm0hc" />
 <div align="center">
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=32&pause=1000&color=4285F4&center=true&vCenter=true&width=600&lines=Hey%2C+I'm+Raffy+%F0%9F%91%8B;Welcome+to+my+GitHub;Full+Stack+Developer+%7C+Designer" alt="Typing SVG" />
