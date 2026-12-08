@@ -1,11 +1,8 @@
+
 <!-- Header Wave -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:4285F4,100:BF91F3&height=220§ion=header&text=Raffy%20Lapiz&fontSize=44&fontColor=ffffff&fontAlignY=33&desc=Full%20Stack%20Developer%20%7C%20UI%2FUX%20Designer&descAlignY=53&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
-</div>
-
-<!-- Typing Intro -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Raffy-3350/Raffy-3350/main/typing.svg" alt="Typing Animation" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B27,50:4285F4,100:BF91F3&height=260§ion=header&text=Raffy%20Lapiz&fontSize=44&fontColor=ffffff&fontAlignY=28&desc=Full%20Stack%20Developer%20%7C%20UI%2FUX%20Designer&descAlignY=56&descSize=16&animation=fadeIn" width="100%" alt="Header Banner" />
+   <img src="https://raw.githubusercontent.com/Raffy-3350/Raffy-3350/main/typing.svg" alt="Typing Animation" />
 </div>
 
 <!-- Social Links & Profile Views -->
@@ -97,6 +94,7 @@
 </div>
 
 <!-- Footer Wave -->
+<!-- Footer Wave -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:BF91F3,50:4285F4,100:1A1B27&height=100§ion=footer" width="100%" alt="Footer Wave" />
+  <img src="https://raw.githubusercontent.com/Raffy-3350/Raffy-3350/main/footer.svg" width="100%" alt="Footer Wave" />
 </div>
